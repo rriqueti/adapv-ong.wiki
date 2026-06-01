@@ -1,2 +1,0 @@
-imagem do excel que não apareceu no video --- https://drive.google.com/file/d/1ZC4_NpJO3ZA3BPr3dBeZFifmpd9eMTTe/view?usp=sharing
-video da atividade ---- https://drive.google.com/file/d/1jmR02HIYcg1OOJbv0T97-tdwvVYDxLrK/view?usp=sharing
